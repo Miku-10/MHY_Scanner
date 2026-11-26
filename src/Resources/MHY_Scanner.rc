@@ -27,8 +27,8 @@ IDI_ICON1               ICON                    "MHY_Scanner.ico"
 //
 
 VS_VERSION_INFO VERSIONINFO
- FILEVERSION 0,0,0,0
- PRODUCTVERSION 0,0,0,0
+ FILEVERSION 1,20,1,0
+ PRODUCTVERSION 1,20,1,0
  FILEFLAGSMASK 0x3fL
 #ifdef _DEBUG
  FILEFLAGS 0x1L
@@ -45,12 +45,12 @@ BEGIN
         BEGIN
             VALUE "CompanyName", "TODO: <公司名>"
             VALUE "FileDescription", "MHY扫码器"
-            VALUE "FileVersion", "1.1.13"
+            VALUE "FileVersion", "1.20.1"
             VALUE "InternalName", "TODO: <内部名称>"
             VALUE "LegalCopyright", "Copyright (C) 2024"
             VALUE "OriginalFilename", "MHY_Scanner.exe"
             VALUE "ProductName", "TODO: <产品名>"
-            VALUE "ProductVersion", "1.1.14"
+            VALUE "ProductVersion", "1.20.1"
         END
     END
     BLOCK "VarFileInfo"
